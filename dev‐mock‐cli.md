@@ -2,8 +2,8 @@
 
 支持能力/价值：
 
-Mock API
-读取Swagger文档，并生成API接口
-无需担心跨域问题
-安装方便：node环境一行指令安装/Docker启动
-API生成读取顺序：本地mock -> swagger -> remote api
+1. Mock API
+1. 读取Swagger文档，并生成API接口
+1. 无需担心跨域问题
+1. 安装方便：node环境一行指令安装/Docker启动
+1. API生成读取顺序：本地mock -> swagger -> remote api
